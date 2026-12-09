@@ -460,6 +460,7 @@ h1, h2, h3, h4, h5, h6 { text-transform: uppercase; }
 .case-card::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(8, 6, 14, 0) 35%, rgba(8, 6, 14, .85)); }
 .case-card--a::before { background: radial-gradient(75% 80% at 25% 80%, var(--c0), transparent 70%), radial-gradient(70% 80% at 20% 85%, var(--c1), transparent 75%), radial-gradient(70% 70% at 90% 10%, var(--c3), transparent 70%), radial-gradient(60% 60% at 60% 60%, var(--c2), transparent 70%), var(--bg); }
 .case-card--b::before { background: radial-gradient(55% 55% at 25% 75%, var(--c1), transparent 70%), radial-gradient(70% 70% at 80% 90%, var(--c4), transparent 70%), radial-gradient(60% 70% at 10% 10%, var(--c3), transparent 70%), radial-gradient(50% 50% at 50% 40%, var(--c2), transparent 75%), var(--bg); }
+.case-card--c::before { background: radial-gradient(75% 75% at 80% 20%, var(--c3), transparent 70%), radial-gradient(80% 80% at 20% 85%, var(--c4), transparent 72%), radial-gradient(70% 70% at 65% 65%, var(--c2), transparent 76%), var(--bg); }
 .case-card:hover, .case-card:focus-visible { transform: translateY(-6px); }
 .case-card:hover::before, .case-card:focus-visible::before { transform: scale(1.12) rotate(4deg); }
 .case-card__top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
@@ -475,6 +476,10 @@ h1, h2, h3, h4, h5, h6 { text-transform: uppercase; }
 .case-card__niche { font: 500 .75rem var(--f-inter); letter-spacing: .14em; text-transform: uppercase; color: rgba(255, 255, 255, .8); margin-bottom: 10px; }
 .case-card__result { margin-top: 12px; max-width: 34ch; font-size: 1rem; line-height: 1.45; text-shadow: 0 1px 12px rgba(8, 6, 14, .5); }
 .case-card__link { display: inline-flex; align-items: center; gap: 10px; margin-top: 22px; font: 600 13px var(--f-inter); letter-spacing: .06em; text-transform: uppercase; }
+.case-card__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-top: 22px; }
+.case-card__actions .case-card__link { margin-top: 0; }
+.case-card__more { display: inline-flex; min-height: 44px; align-items: center; color: var(--cool-white); font: 600 13px var(--f-inter); letter-spacing: .04em; text-transform: uppercase; }
+.case-card__legal { max-width: 54ch; margin-top: 10px; color: rgba(255, 255, 255, .78); font-size: .72rem; line-height: 1.45; }
 .case-card__link i { width: 34px; height: 34px; border-radius: 50%; background: var(--yellow); color: #111; display: grid; place-items: center; font-style: normal; transition: transform .3s; }
 .case-card:hover .case-card__link i { transform: rotate(-45deg); }
 .case-card:focus-visible { outline: 2px solid var(--yellow); outline-offset: 4px; }
