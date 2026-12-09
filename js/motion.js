@@ -72,7 +72,7 @@
     });
   });
 
-  // ---------- 5. Курсор «Смотреть»: только над карточками кейсов и портфолио, не на тач-экранах ----------
+  // ---------- 5. Курсор «Смотреть»: только над сертификатами и видео, не на тач-экранах ----------
   if (!touch) {
     const cur = document.createElement('div');
     cur.className = 'view-cursor';
@@ -87,12 +87,12 @@
     window.addEventListener('mousemove', (e) => {
       xTo(e.clientX); yTo(e.clientY);
       const t = e.target;
-      const overCase = t.closest && t.closest('.case-card, .cert__img--photo, .vcard');
+      const overViewItem = t.closest && t.closest('.cert__img--photo, .vcard');
       const overPortfolio = t === portfolio && portfolio.style.cursor === 'pointer';
-      set(!!(overCase || overPortfolio));
+      set(!!(overViewItem || overPortfolio));
     }, { passive: true });
     document.addEventListener('mouseleave', () => set(false));
-    window.addEventListener('scroll', () => { if (on && portfolio && portfolio.style.cursor !== 'pointer' && !document.querySelector('.case-card:hover, .cert__img--photo:hover, .vcard:hover')) set(false); }, { passive: true });
+    window.addEventListener('scroll', () => { if (on && portfolio && portfolio.style.cursor !== 'pointer' && !document.querySelector('.cert__img--photo:hover, .vcard:hover')) set(false); }, { passive: true });
   }
 
 

@@ -36,7 +36,7 @@ html.lenis-on.lenis-stopped { overflow: hidden; }
   scale: 0;
 }
 .view-cursor.is-on { scale: 1; opacity: 1; }
-html.view-cursor-on .case-card, html.view-cursor-on .case-card *, html.view-cursor-on .cert__img--photo, html.view-cursor-on #cardScrollCanvas, html.view-cursor-on .vcard, html.view-cursor-on .vcard * { cursor: none !important; }
+html.view-cursor-on .cert__img--photo, html.view-cursor-on #cardScrollCanvas, html.view-cursor-on .vcard, html.view-cursor-on .vcard * { cursor: none !important; }
 @media (hover: none), (pointer: coarse) { .view-cursor { display: none; } }
 @media (prefers-reduced-motion: reduce) { .view-cursor { display: none; } }
 
