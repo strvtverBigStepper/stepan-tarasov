@@ -519,6 +519,7 @@ h1, h2, h3, h4, h5, h6 { text-transform: uppercase; }
 }
 .timeline__item:first-child::before { background: var(--yellow); }
 .timeline__year { font-weight: 900; color: var(--yellow); font-size: .9rem; letter-spacing: .06em; text-transform: uppercase; }
+.month { display: inline-block; white-space: nowrap; overflow-wrap: normal; word-break: keep-all; }
 .timeline__item h3 { font-size: clamp(1.3rem, 3vw, 1.8rem); margin: 4px 0; }
 .timeline__item p { color: var(--text-secondary); }
 @media (min-width: 900px) {
@@ -550,6 +551,7 @@ h1, h2, h3, h4, h5, h6 { text-transform: uppercase; }
   .certs { grid-auto-flow: row; grid-template-columns: repeat(5, 1fr); overflow: visible; margin: 0; padding: 0; }
 }
 .cert {
+  min-width: 0;
   scroll-snap-align: start;
   background: var(--slate-mid); border: 1px solid var(--slate-light); border-radius: var(--radius); padding: 16px;
 }
@@ -1066,6 +1068,22 @@ h1, h2, h3, h4, h5, h6 { text-transform: uppercase; }
 .tlogo--foxmotion { height: 40px; }
 .tlogo--foxmotion img { border-radius: 50%; box-shadow: 0 0 0 1px rgba(255, 255, 255, .25); }
 .timeline__item:hover .tlogo--like .tlogo__c { filter: brightness(1.2); }
+
+/* Логотипы с белым фоном в строках карьеры */
+.tlogo--brand {
+  display: inline-flex; align-items: center; justify-content: center;
+  box-sizing: border-box; overflow: hidden; padding: 2px 4px;
+  border-radius: 3px; background: #fff;
+}
+.tlogo--brand img { width: 100%; height: 100%; object-fit: contain; opacity: .92; }
+.tlogo--atmosfera { width: 88px; height: 26px; }
+.tlogo--business-booster { width: 80px; height: 42px; }
+.timeline__item:hover .tlogo--brand img,
+.timeline__item:focus-within .tlogo--brand img { opacity: .92; }
+@media (max-width: 520px) {
+  .tlogo--atmosfera { width: 76px; height: 23px; }
+  .tlogo--business-booster { width: 70px; height: 36px; }
+}
 
 
 /* ===== Видео и креатив ===== */
